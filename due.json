@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T15:46",
+ "generated": "2026-12-01T16:46",
  "today": "2026-12-01",
  "assets": {
   "BOOTH1": {
@@ -123,9 +123,9 @@
     {
      "label": "Weekly",
      "cadence": "Weekly",
-     "last": "2026-11-25",
-     "due": "2026-12-01",
-     "state": "due",
+     "last": "2026-12-01",
+     "due": "2026-12-08",
+     "state": "ok",
      "period": "week"
     }
    ],
@@ -231,7 +231,7 @@
     {
      "label": "Monthly",
      "cadence": "Monthly",
-     "last": "2026-11-09",
+     "last": "2026-12-01",
      "due": "2026-12-05",
      "state": "ok"
     }
@@ -243,9 +243,9 @@
     {
      "label": "Weekly",
      "cadence": "Weekly",
-     "last": "2026-11-25",
-     "due": "2026-11-30",
-     "state": "due",
+     "last": "2026-12-01",
+     "due": "2026-12-07",
+     "state": "ok",
      "period": "week"
     }
    ],
@@ -256,9 +256,9 @@
     {
      "label": "Weekly",
      "cadence": "Monthly",
-     "last": "2026-11-25",
-     "due": "2026-11-30",
-     "state": "due",
+     "last": "2026-12-01",
+     "due": "2026-12-07",
+     "state": "ok",
      "period": "week"
     }
    ],
@@ -269,7 +269,7 @@
     {
      "label": "Monthly",
      "cadence": "Monthly",
-     "last": "2026-11-25",
+     "last": "2026-12-01",
      "due": "2026-12-05",
      "state": "ok"
     }
