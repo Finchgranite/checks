@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T08:46",
+ "generated": "2026-12-02T09:46",
  "today": "2026-12-02",
  "assets": {
   "BOOTH1": {
@@ -161,7 +161,7 @@
     {
      "label": "Weekly",
      "cadence": "Weekly",
-     "last": "2026-12-01",
+     "last": "2026-12-02",
      "due": "2026-12-08",
      "state": "ok",
      "period": "week"
@@ -180,9 +180,9 @@
     {
      "label": "Weekly",
      "cadence": "Weekly",
-     "last": "2026-11-25",
-     "due": "2026-12-01",
-     "state": "due",
+     "last": "2026-12-02",
+     "due": "2026-12-08",
+     "state": "ok",
      "period": "week"
     }
    ],
@@ -199,9 +199,9 @@
     {
      "label": "Weekly",
      "cadence": "Weekly",
-     "last": "2026-11-25",
-     "due": "2026-12-01",
-     "state": "due",
+     "last": "2026-12-02",
+     "due": "2026-12-08",
+     "state": "ok",
      "period": "week"
     }
    ],
@@ -460,9 +460,9 @@
     {
      "label": "Weekly",
      "cadence": "Weekly",
-     "last": "2026-11-25",
-     "due": "2026-12-01",
-     "state": "due",
+     "last": "2026-12-02",
+     "due": "2026-12-08",
+     "state": "ok",
      "period": "week"
     }
    ],
