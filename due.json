@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T09:03",
+ "generated": "2026-12-05T09:55",
  "today": "2026-12-05",
  "assets": {
   "BOOTH1": {
@@ -405,11 +405,19 @@
   "SAW2": {
    "checks": [
     {
+     "label": "Monthly",
+     "cadence": "Monthly",
+     "last": null,
+     "due": "2026-12-07",
+     "state": "first",
+     "period": "week"
+    },
+    {
      "label": "Weekly",
      "cadence": "Weekly",
      "last": "2026-11-23",
-     "due": "2026-11-30",
-     "state": "due",
+     "due": "2026-12-07",
+     "state": "ok",
      "period": "week"
     }
    ],
