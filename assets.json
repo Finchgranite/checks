@@ -877,7 +877,7 @@
    "Both guard-locking gates work - gate stays LOCKED while the blade runs down, releases only once it has stopped",
    "No tape, ties, wedges or bridged switches on either gate switch",
    "Mesh panels, rear panels and expanding gate secure - no gaps opened up",
-   "E-stops clear to reach, reset and labelled",
+   "E-stop on the control panel clear to reach, reset and labelled",
    "Water feed flowing, nozzles clear",
    "Grass mist lining on the rear wall and saw side in place, not torn or clogged",
    "Leads, plugs and glands sound; panel closed and dry",
@@ -885,7 +885,7 @@
   ],
   "weekly_when": "Monday (any day that week counts)",
   "monthly": [
-   "Press EVERY e-stop in turn - saw stops each time (count them)",
+   "Press the e-stop on the control panel (the only one) with the blade running - saw stops",
    "Blade running: try EACH gate - must stay locked until the blade stops",
    "Open a gate, then press start - the saw must NOT start",
    "Time the run-down, stop to gate release - seconds on the form",
