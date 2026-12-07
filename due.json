@@ -1,15 +1,23 @@
 {
- "generated": "2026-12-07T07:27",
+ "generated": "2026-12-07T09:47",
  "today": "2026-12-07",
  "assets": {
   "BOOTH1": {
    "checks": [
     {
-     "label": "Monthly + weekly",
+     "label": "Weekly",
+     "cadence": "Weekly",
+     "last": "2026-12-07",
+     "due": "2026-12-14",
+     "state": "ok",
+     "period": "week"
+    },
+    {
+     "label": "Monthly",
      "cadence": "Monthly",
-     "last": "2026-12-01",
-     "due": "2026-12-07",
-     "state": "due",
+     "last": "2026-12-07",
+     "due": "2027-01-04",
+     "state": "ok",
      "period": "week"
     }
    ],
@@ -39,9 +47,9 @@
     {
      "label": "Weekly",
      "cadence": "Weekly",
-     "last": "2026-12-02",
-     "due": "2026-12-08",
-     "state": "due",
+     "last": "2026-12-07",
+     "due": "2026-12-15",
+     "state": "ok",
      "period": "week"
     }
    ],
@@ -77,9 +85,9 @@
     {
      "label": "Weekly",
      "cadence": "Weekly",
-     "last": "2026-12-02",
-     "due": "2026-12-08",
-     "state": "due",
+     "last": "2026-12-07",
+     "due": "2026-12-15",
+     "state": "ok",
      "period": "week"
     }
    ],
@@ -96,9 +104,9 @@
     {
      "label": "Weekly",
      "cadence": "Weekly",
-     "last": "2026-12-02",
-     "due": "2026-12-08",
-     "state": "due",
+     "last": "2026-12-07",
+     "due": "2026-12-15",
+     "state": "ok",
      "period": "week"
     }
    ],
@@ -115,9 +123,9 @@
     {
      "label": "Weekly",
      "cadence": "Weekly",
-     "last": "2026-12-01",
-     "due": "2026-12-08",
-     "state": "due",
+     "last": "2026-12-07",
+     "due": "2026-12-15",
+     "state": "ok",
      "period": "week"
     }
    ],
@@ -191,9 +199,9 @@
     {
      "label": "Weekly",
      "cadence": "Weekly",
-     "last": "2026-12-02",
-     "due": "2026-12-08",
-     "state": "due",
+     "last": "2026-12-07",
+     "due": "2026-12-15",
+     "state": "ok",
      "period": "week"
     }
    ],
@@ -296,11 +304,19 @@
   "CNC1": {
    "checks": [
     {
-     "label": "Monthly + weekly",
+     "label": "Weekly",
+     "cadence": "Weekly",
+     "last": "2026-12-07",
+     "due": "2026-12-14",
+     "state": "ok",
+     "period": "week"
+    },
+    {
+     "label": "Monthly",
      "cadence": "Monthly",
-     "last": "2026-11-02",
-     "due": "2026-12-07",
-     "state": "due",
+     "last": "2026-12-07",
+     "due": "2027-01-04",
+     "state": "ok",
      "period": "week"
     }
    ],
@@ -309,11 +325,19 @@
   "POL1": {
    "checks": [
     {
-     "label": "Monthly + weekly",
+     "label": "Weekly",
+     "cadence": "Weekly",
+     "last": "2026-12-07",
+     "due": "2026-12-14",
+     "state": "ok",
+     "period": "week"
+    },
+    {
+     "label": "Monthly",
      "cadence": "Monthly",
-     "last": "2026-11-03",
-     "due": "2026-12-07",
-     "state": "due",
+     "last": "2026-12-07",
+     "due": "2027-01-04",
+     "state": "ok",
      "period": "week"
     }
    ],
@@ -324,9 +348,9 @@
     {
      "label": "Weekly",
      "cadence": "Weekly",
-     "last": "2026-12-01",
-     "due": "2026-12-07",
-     "state": "due",
+     "last": "2026-12-07",
+     "due": "2026-12-14",
+     "state": "ok",
      "period": "week"
     }
    ],
@@ -337,9 +361,9 @@
     {
      "label": "Weekly",
      "cadence": "Weekly",
-     "last": "2026-12-05",
-     "due": "2026-12-08",
-     "state": "due",
+     "last": "2026-12-07",
+     "due": "2026-12-15",
+     "state": "ok",
      "period": "week"
     }
    ],
@@ -350,7 +374,7 @@
     {
      "label": "Monthly",
      "cadence": "Weekly",
-     "last": "2026-12-02",
+     "last": "2026-12-07",
      "due": "2026-12-16",
      "state": "ok"
     }
@@ -362,9 +386,9 @@
     {
      "label": "Weekly",
      "cadence": "Weekly",
-     "last": "2026-12-05",
-     "due": "2026-12-08",
-     "state": "due",
+     "last": "2026-12-07",
+     "due": "2026-12-15",
+     "state": "ok",
      "period": "week"
     }
    ],
@@ -388,9 +412,9 @@
     {
      "label": "Weekly",
      "cadence": "Weekly",
-     "last": "2026-12-05",
-     "due": "2026-12-07",
-     "state": "due",
+     "last": "2026-12-07",
+     "due": "2026-12-14",
+     "state": "ok",
      "period": "week"
     },
     {
