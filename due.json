@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-08T09:52",
- "today": "2026-12-08",
+ "generated": "2026-12-09T08:47",
+ "today": "2026-12-09",
  "assets": {
   "BOOTH1": {
    "checks": [
@@ -57,7 +57,7 @@
     {
      "label": "LOLER thorough examination (Zurich)",
      "due": "2026-12-09",
-     "state": "ok"
+     "state": "due"
     }
    ]
   },
@@ -76,7 +76,7 @@
     {
      "label": "LOLER thorough examination (Zurich)",
      "due": "2026-12-09",
-     "state": "ok"
+     "state": "due"
     }
    ]
   },
@@ -95,7 +95,7 @@
     {
      "label": "LOLER thorough examination (Zurich)",
      "due": "2026-12-09",
-     "state": "ok"
+     "state": "due"
     }
    ]
   },
@@ -114,7 +114,7 @@
     {
      "label": "LOLER thorough examination (Zurich)",
      "due": "2026-12-09",
-     "state": "ok"
+     "state": "due"
     }
    ]
   },
@@ -492,7 +492,7 @@
     {
      "label": "LOLER thorough examination (Zurich)",
      "due": "2026-12-09",
-     "state": "ok"
+     "state": "due"
     }
    ]
   }
