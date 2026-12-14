@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T08:00",
+ "generated": "2026-12-14T12:59",
  "today": "2026-12-14",
  "assets": {
   "BOOTH1": {
@@ -314,9 +314,9 @@
     {
      "label": "Weekly",
      "cadence": "Weekly",
-     "last": "2026-12-07",
-     "due": "2026-12-14",
-     "state": "due",
+     "last": "2026-12-14",
+     "due": "2026-12-21",
+     "state": "ok",
      "period": "week"
     },
     {
