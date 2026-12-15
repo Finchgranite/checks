@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T15:59",
- "today": "2026-12-14",
+ "generated": "2026-12-15T06:47",
+ "today": "2026-12-15",
  "assets": {
   "BOOTH1": {
    "checks": [
@@ -430,7 +430,7 @@
      "cadence": "Monthly",
      "last": "2026-11-16",
      "due": "2026-12-15",
-     "state": "ok"
+     "state": "due"
     },
     {
      "label": "Weekly",
@@ -458,7 +458,7 @@
      "cadence": "Monthly",
      "last": "2026-11-17",
      "due": "2026-12-15",
-     "state": "ok"
+     "state": "due"
     }
    ],
    "external": []
