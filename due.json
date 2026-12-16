@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15T06:47",
- "today": "2026-12-15",
+ "generated": "2026-12-16T06:47",
+ "today": "2026-12-16",
  "assets": {
   "BOOTH1": {
    "checks": [
@@ -384,7 +384,7 @@
      "cadence": "Weekly",
      "last": "2026-12-07",
      "due": "2026-12-16",
-     "state": "ok"
+     "state": "due"
     }
    ],
    "external": []
@@ -430,7 +430,7 @@
      "cadence": "Monthly",
      "last": "2026-11-16",
      "due": "2026-12-15",
-     "state": "due"
+     "state": "overdue"
     },
     {
      "label": "Weekly",
@@ -458,7 +458,7 @@
      "cadence": "Monthly",
      "last": "2026-11-17",
      "due": "2026-12-15",
-     "state": "due"
+     "state": "overdue"
     }
    ],
    "external": []
